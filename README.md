@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24.3K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
+  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24.4K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
   <a href="https://www.youtube.com/@FazalHamzaKhan?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_Hamza_Khan-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal Hamza Khan"></a>
   <a href="https://www.linkedin.com/in/fazal-hamza-khan-0662b0303/"><img src="https://img.shields.io/badge/LinkedIn-fazal--hamza--khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:fazalhamzakhaan@gmail.com"><img src="https://img.shields.io/badge/Email-fazalhamzakhaan-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -27,7 +27,7 @@
 
 <table align="center">
   <tr>
-    <td align="center"><h2>24.3K+</h2>YouTube<br>Subscribers</td>
+    <td align="center"><h2>24.4K+</h2>YouTube<br>Subscribers</td>
     <td align="center"><h2>2,400+</h2>Tech Guides &<br>Videos Published</td>
     <td align="center"><h2>BS CS</h2>Student & Practical<br>Tech Enthusiast</td>
     <td align="center"><h2>DevOps</h2>Cloud, Containers<br>& Automation Focus</td>
@@ -68,7 +68,7 @@
 <!--START_SECTION:videos-->
 <h4>☁️ Latest on @FazalHamzaKhan (Cloud & DevOps)</h4>
 <table>
-<tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Ak1rZgHwwxg"><img src="https://i.ytimg.com/vi/Ak1rZgHwwxg/mqdefault.jpg" width="250" alt="How to Create Your First S3 Bucket on AWS (Beginner Tutorial)"></a><br><a href="https://www.youtube.com/watch?v=Ak1rZgHwwxg"><sub><b>How to Create Your First S3 Bucket on AWS (Beginner Tutorial)</b></sub></a><br><sub>🆕 Latest Upload</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=OER3hVxJhp0"><img src="https://i.ytimg.com/vi/OER3hVxJhp0/mqdefault.jpg" width="250" alt="Public vs Private vs Hybrid Cloud Explained for Beginners"></a><br><a href="https://www.youtube.com/watch?v=OER3hVxJhp0"><sub><b>Public vs Private vs Hybrid Cloud Explained for Beginners</b></sub></a><br><sub>🆕 Latest Upload</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Q4POJSgMDQQ"><img src="https://i.ytimg.com/vi/Q4POJSgMDQQ/mqdefault.jpg" width="250" alt="IaaS vs PaaS vs SaaS Explained with Simple Examples"></a><br><a href="https://www.youtube.com/watch?v=Q4POJSgMDQQ"><sub><b>IaaS vs PaaS vs SaaS Explained with Simple Examples</b></sub></a><br><sub>🆕 Latest Upload</sub></td></tr>
+<tr><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=-Ykpb_IMiGg"><img src="https://i.ytimg.com/vi/-Ykpb_IMiGg/mqdefault.jpg" width="250" alt="How to Host a Static Website on AWS S3 (Beginner Tutorial)"></a><br><a href="https://www.youtube.com/watch?v=-Ykpb_IMiGg"><sub><b>How to Host a Static Website on AWS S3 (Beginner Tutorial)</b></sub></a><br><sub>🆕 Latest Upload</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=Ak1rZgHwwxg"><img src="https://i.ytimg.com/vi/Ak1rZgHwwxg/mqdefault.jpg" width="250" alt="How to Create Your First S3 Bucket on AWS (Beginner Tutorial)"></a><br><a href="https://www.youtube.com/watch?v=Ak1rZgHwwxg"><sub><b>How to Create Your First S3 Bucket on AWS (Beginner Tutorial)</b></sub></a><br><sub>🆕 Latest Upload</sub></td><td align="center" valign="top" width="33%"><a href="https://www.youtube.com/watch?v=OER3hVxJhp0"><img src="https://i.ytimg.com/vi/OER3hVxJhp0/mqdefault.jpg" width="250" alt="Public vs Private vs Hybrid Cloud Explained for Beginners"></a><br><a href="https://www.youtube.com/watch?v=OER3hVxJhp0"><sub><b>Public vs Private vs Hybrid Cloud Explained for Beginners</b></sub></a><br><sub>🆕 Latest Upload</sub></td></tr>
 </table>
 
 <h4>🔥 Most Popular on @FazalTechWorld (24K+ Tech Channel)</h4>

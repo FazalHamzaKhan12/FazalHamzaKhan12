@@ -31,7 +31,7 @@ text{font-family:-apple-system,'Segoe UI',Helvetica,Arial,sans-serif}
 <text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:6s">24K+ YouTube Community · 2.4K+ Tech Videos</text>
 <text class="tag" x="250" y="168" style="animation:cycle 12s infinite;animation-delay:9s">Linux · Docker · AWS · CI/CD · Automation</text>
 <g style="animation:rise .8s 0.4s backwards"><rect x="250" y="205" width="160" height="58" rx="14" fill="#0284c71a" stroke="#0284c7aa"/>
-<text x="330" y="233" text-anchor="middle" class="num">24.3K+</text><text x="330" y="252" text-anchor="middle" class="lab">YouTube</text></g>
+<text x="330" y="233" text-anchor="middle" class="num">24.4K+</text><text x="330" y="252" text-anchor="middle" class="lab">YouTube</text></g>
 <g style="animation:rise .8s 0.52s backwards"><rect x="425" y="205" width="160" height="58" rx="14" fill="#0284c71a" stroke="#0284c7aa"/>
 <text x="505" y="233" text-anchor="middle" class="num">2,400+</text><text x="505" y="252" text-anchor="middle" class="lab">Videos</text></g>
 <g style="animation:rise .8s 0.64s backwards"><rect x="600" y="205" width="160" height="58" rx="14" fill="#0284c71a" stroke="#0284c7aa"/>
