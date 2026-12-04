@@ -7,7 +7,7 @@
 </a>
 
 <p align="center">
-  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
+  <a href="https://www.youtube.com/@FazalTechWorld?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_TechWorld_(24.4K%2B)-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal TechWorld"></a>
   <a href="https://www.youtube.com/@FazalHamzaKhan?sub_confirmation=1"><img src="https://img.shields.io/badge/YouTube-Fazal_Hamza_Khan-FF0000?style=for-the-badge&logo=youtube&logoColor=white" alt="Fazal Hamza Khan"></a>
   <a href="https://www.linkedin.com/in/fazal-hamza-khan-0662b0303/"><img src="https://img.shields.io/badge/LinkedIn-fazal--hamza--khan-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="mailto:fazalhamzakhaan@gmail.com"><img src="https://img.shields.io/badge/Email-fazalhamzakhaan-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
@@ -27,7 +27,7 @@
 
 <table align="center">
   <tr>
-    <td align="center"><h2>24K+</h2>YouTube<br>Subscribers</td>
+    <td align="center"><h2>24.4K+</h2>YouTube<br>Subscribers</td>
     <td align="center"><h2>2,400+</h2>Tech Guides &<br>Videos Published</td>
     <td align="center"><h2>BS CS</h2>Student & Practical<br>Tech Enthusiast</td>
     <td align="center"><h2>DevOps</h2>Cloud, Containers<br>& Automation Focus</td>
