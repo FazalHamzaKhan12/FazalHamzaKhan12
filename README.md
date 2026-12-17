@@ -37,7 +37,7 @@
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**3** GitHub followers · **9** public repos · **0** stars · **1** forks
+**3** GitHub followers · **9** public repos · **1** stars · **1** forks
 <!--END_SECTION:numbers-->
 
 </div>
@@ -53,7 +53,7 @@
 <!--START_SECTION:projects-->
 | Project | What it is | ⭐ Stars | 🍴 Forks |
 | --- | --- | ---: | ---: |
-| [**Devops-Lifetime**](https://github.com/FazalHamzaKhan12/Devops-Lifetime) | Structured DevOps learning challenge: daily hands-on practice, scripts, and production notes | 0 | 0 |
+| [**Devops-Lifetime**](https://github.com/FazalHamzaKhan12/Devops-Lifetime) | Structured DevOps learning challenge: daily hands-on practice, scripts, and production notes | 1 | 0 |
 | [**dockerfile_flaskapp**](https://github.com/FazalHamzaKhan12/dockerfile_flaskapp) | Multi-stage Dockerized Flask application with container best practices | 0 | 0 |
 | [**flixaura_movie_app**](https://github.com/FazalHamzaKhan12/flixaura_movie_app) | Mobile streaming catalog app in Flutter with REST API integration | 0 | 0 |
 | [**Personal-Portfolio-Page**](https://github.com/FazalHamzaKhan12/Personal-Portfolio-Page) | Personal portfolio website showcasing interactive web projects | 0 | 0 |
