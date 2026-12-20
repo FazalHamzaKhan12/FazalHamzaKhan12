@@ -37,7 +37,7 @@
 <div align="center">
 
 <!--START_SECTION:numbers-->
-**3** GitHub followers · **9** public repos · **1** stars · **1** forks
+**3** GitHub followers · **10** public repos · **1** stars · **1** forks
 <!--END_SECTION:numbers-->
 
 </div>
